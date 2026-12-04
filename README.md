@@ -1,10 +1,10 @@
-Proprietary License — All Rights Reserved
+# Proprietary License — All Rights Reserved
 
-Copyright (c) 2026 CHILLY. All rights reserved.
+## Copyright (c) 2026 CHILLY. All rights reserved.
 
 1. Ownership
 
-This project and all of its contents—including source code, assets, documentation, designs, and media (collectively, the "Work")—are the exclusive intellectual property of CHILLY.
+This project and all of its contents—including source code, assets, documentation, designs, and media (collectively, the "Work")—are the exclusive intellectual property of **CHILLY.**
 
 2. Restrictions
 
@@ -16,12 +16,10 @@ Unless explicitly authorized in writing by the copyright holder, you may not:
 
 3. Permitted Use
 
-You may only view or access the Work directly through the official source where the copyright holder has made it available, strictly for personal, non-commercial viewing or evaluation.
+You may only *view* or *access* the Work directly through the **official** source where the copyright holder has made it available, strictly for personal, non-commercial viewing or evaluation.
 
 4. Disclaimer of Warranty
 
 THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE WORK.
-
-5. Contact
 
 To request permission or licensing inquiries, contact: [Your Email Address]
